@@ -32,6 +32,7 @@ INDEX VERSION 1.134+C:\pleiades\2026-03\java2\.metadata\.plugins\org.eclipse.jdt
 3725065352.index
 455396967.index
 1393073337.index
+593651766.index
 1560698064.index
 474548862.index
 4064766802.index
