@@ -4,16 +4,10 @@ public class Exp55_1 {
 	public static void main(String[] args) {
 		ArrayList<String> listName = new ArrayList<>(Arrays.asList(
 				"佐藤"
-				
-				
-				
 				));
-				
 		System.out.println(listName);
-		
 		boolean flag = false;
 		String name = "佐藤";
-		
 		for(int i = 0 ; i < listName.size() ; i++){
 			if(listName.get(i).equals(name)){
 				flag = true;
