@@ -17,5 +17,10 @@ public class Exp74_2 {
 			System.out.println("ファイルが見つかりません");
 		}
 		
+		
+		
+		
+		
+		
 	}
 }
